@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinefieldGame.ConsoleUI", "MinefieldGame.ConsoleUI\MinefieldGame.ConsoleUI.csproj", "{AF348A73-0A8E-489C-A398-17B84CC5DBDD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinefieldGame.Core", "MinefieldGame.Core\MinefieldGame.Core.csproj", "{D02E2D49-D2C6-432B-9BA4-99615057C56E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{33F01E8E-67BA-444E-BD3B-0B165B041766}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{730828D5-30F7-4E09-AD5C-09B8F3BF597F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinefieldGame.Core.Tests", "MinefieldGame.Core.Tests\MinefieldGame.Core.Tests.csproj", "{AF186F18-7B17-406F-AF10-18DD9AD3FC2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinefieldGame.ConsoleUI.Tests", "MinefieldGame.ConsoleUI.Tests\MinefieldGame.ConsoleUI.Tests.csproj", "{9A607B06-2B5F-48C5-8013-B450EC5AE3CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF348A73-0A8E-489C-A398-17B84CC5DBDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF348A73-0A8E-489C-A398-17B84CC5DBDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF348A73-0A8E-489C-A398-17B84CC5DBDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF348A73-0A8E-489C-A398-17B84CC5DBDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D02E2D49-D2C6-432B-9BA4-99615057C56E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D02E2D49-D2C6-432B-9BA4-99615057C56E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D02E2D49-D2C6-432B-9BA4-99615057C56E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D02E2D49-D2C6-432B-9BA4-99615057C56E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF186F18-7B17-406F-AF10-18DD9AD3FC2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF186F18-7B17-406F-AF10-18DD9AD3FC2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF186F18-7B17-406F-AF10-18DD9AD3FC2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF186F18-7B17-406F-AF10-18DD9AD3FC2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A607B06-2B5F-48C5-8013-B450EC5AE3CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A607B06-2B5F-48C5-8013-B450EC5AE3CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A607B06-2B5F-48C5-8013-B450EC5AE3CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A607B06-2B5F-48C5-8013-B450EC5AE3CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AF348A73-0A8E-489C-A398-17B84CC5DBDD} = {33F01E8E-67BA-444E-BD3B-0B165B041766}
+		{D02E2D49-D2C6-432B-9BA4-99615057C56E} = {33F01E8E-67BA-444E-BD3B-0B165B041766}
+		{AF186F18-7B17-406F-AF10-18DD9AD3FC2A} = {730828D5-30F7-4E09-AD5C-09B8F3BF597F}
+		{9A607B06-2B5F-48C5-8013-B450EC5AE3CA} = {730828D5-30F7-4E09-AD5C-09B8F3BF597F}
+	EndGlobalSection
+EndGlobal
